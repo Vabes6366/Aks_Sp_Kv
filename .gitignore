@@ -1,0 +1,12 @@
+﻿.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+kubeconfig
+generated_id_rsa.pub
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
